@@ -14,10 +14,10 @@ jobs:
     needs: [build-ipxe]
     steps:
       # Checkout the repository, this is needed for 'gh' to work
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v4.2.2
 
       - name: Download ipxe release file
-        uses: actions/download-artifact@9bc31d5ccc31df68ecc42ccf4149144866c47d8a #v3.0.2
+        uses: actions/download-artifact@v4.1.7
         with:
           name: ipxe.tar.xz
 
