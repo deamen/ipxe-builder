@@ -23,7 +23,7 @@ jobs:
       - name: Install buildah
         run: |
           sudo apt-get update
-          sudo apt-get install -y buildah qemu-user-static
+          sudo apt-get install -y buildah
 
       - name: Build the iPXE
         run: ./build_ipxe.sh
